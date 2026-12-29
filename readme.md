@@ -1,5 +1,7 @@
 # Arkanoid
 
+https://github.com/user-attachments/assets/d1458acc-2fe1-4f2e-964a-3b599a2eb2c8
+
 Minimal arcade game based on the classic Arkanoid, made in OpenGL.
 
 Developed as final project of the *Graphics Programming* course for the Master in Computer Game Development.
